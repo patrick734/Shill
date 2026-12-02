@@ -14,7 +14,7 @@ export const SITE = {
     shill: "0xcA0281FFead8AFe33739507ceDDEF808FfBE6464" as `0x${string}` | "",
     feeVault: "0xf926b34FA92764cffC3D0a9d597c3297bDe4e77a" as `0x${string}` | "",
     /** The $SHILL token, once launched on Montra. */
-    token: "" as `0x${string}` | "",
+    token: "0x089aafb40aec9e62972bcc96cf3578f5ce789e40" as `0x${string}` | "",
   },
   /** Block the router was deployed at (for reading its swap history). */
   deployBlock: 15470299,
