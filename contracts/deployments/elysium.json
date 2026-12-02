@@ -1,0 +1,11 @@
+{
+  "chainId": 99901,
+  "deployBlock": 15470299,
+  "owner": "0xD5f600e17603ee0f1fD00E9308A0ee42d93883a4",
+  "treasury": "0xD5f600e17603ee0f1fD00E9308A0ee42d93883a4",
+  "ShillFeeVault": "0xf926b34FA92764cffC3D0a9d597c3297bDe4e77a",
+  "Shill": "0xcA0281FFead8AFe33739507ceDDEF808FfBE6464",
+  "feeBps": 100,
+  "referrerShareBps": 5000,
+  "creatorShareBps": 2500
+}
